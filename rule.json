@@ -1,0 +1,30 @@
+
+{
+  "generation_rules": [
+    {
+      "id": "rule_001",
+      "name": "の接続型",
+      "pattern": "aのb",
+      "word_count": 2,
+      "separator": "の",
+      "wordtype_constraint": "any",
+      "conditions": [
+        "異なる2つの単語を使用する",
+        "漢字とカタカナの組み合わせを許可する"
+      ]
+    },
+    {
+      "id": "rule_002",
+      "name": "直接結合型",
+      "pattern": "ab",
+      "word_count": 2,
+      "separator": "",
+      "wordtype_constraint": "same",
+      "conditions": [
+        "異なる2つの単語を使用する",
+        "2つの単語のwordtypeが一致していることを条件とする",
+        "接続詞を使用せず直接結合する"
+      ]
+    }
+  ]
+}
