@@ -14,19 +14,24 @@
 
 ## 主な機能
 入力されたキーワードに関連する単語の検索
+
 単語の意味的な特徴や関連語を利用した候補選択
+
 生成規則に基づいた単語の組み合わせ
+
 Transformerによるオリジナル造語の生成
 
 
 ## 使用技術
-分類	技術
-言語	Python
-機械学習ライブラリ	PyTorch
-開発環境	Google Colab
-モデル構造	Transformer Encoder
-データ形式	JSON
-AIモデル
+| 分類 |	技術 |
+|---|---|
+| 言語 | Python |
+| 機械学習ライブラリ |	PyTorch |
+| 開発環境 | Google Colab |
+| モデル構造 | Transformer Encoder |
+| データ形式 | JSON |
+
+## AIモデル
 
 PyTorchを使用し、Transformer Encoderをベースとした独自の文字生成モデルを実装しています。
 
@@ -35,16 +40,18 @@ Causal Maskを導入し、過去の文字情報をもとに次の文字を予測
 主な設定は以下のとおりです。
 
 項目	設定
-トークン単位	文字単位
-語彙数	671
-Embedding Dimension	256
-Attention Heads	8
-Encoder Layers	6
-Feed Forward Dimension	1024
-Dropout	0.1
-最大系列長	96
-パラメータ数	5,107,200
-学習データセット
+| トークン単位 | 文字単位 |
+|---|---|
+| 語彙数	| 671 |
+|Embedding Dimension | 256 |
+| Attention Heads | 8 |
+| Encoder Layers | 6 |
+| Feed Forward Dimension |	1024 |
+| Dropout | 0.1 |
+| 最大系列長 | 96 |
+| パラメータ数 | 5,107,200 |
+
+## 学習データセット
 
 学習データは、単語情報を管理する words.json と、造語の生成規則を管理する rule.json を使用しています。
 
@@ -71,6 +78,7 @@ Google Colab上での実行を想定しています。
 4.すべてのセルを実行を選択し、その後、「学習用データの読み込み」のセルでwords.jsonとrule.jsonを同時に選択しアップロードしてください。
 
 5.「学習処理」のセルに学習終了の文字が表示されて間もなくすると「造語生成」のセルに造語が生成されます。
+
    キーワードの変更は「造語生成」のセルの#テストと書かれている場所の下の単語を変更していただくことで可能です。
 
 ## 現在の課題・今後の改善
@@ -80,4 +88,15 @@ Google Colab上での実行を想定しています。
 生成される造語の多様性の向上
 
 
-# 今後の実装予定
+
+
+
+
+
+
+
+
+
+
+
+
